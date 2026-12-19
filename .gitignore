@@ -1,0 +1,18 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Testing and notebooks
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated models and predictions
+artifacts/
+*.joblib
+
+# External datasets with unverified redistribution license
+/data/*.csv
+
+# Original academic notebook retained locally
+/bigData.ipynb
